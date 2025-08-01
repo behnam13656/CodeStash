@@ -25,7 +25,3 @@
 - JavaScript (ES6+)
 - [Tailwind CSS](https://tailwindcss.com/) - برای استایل‌دهی
 - [Vazirmatn](https://github.com/rastikerdar/vazirmatn) - فونت فارسی
-
-## مجوز
-
-این پروژه تحت مجوز MIT منتشر شده است.
